@@ -1,0 +1,19 @@
+/**
+ * DTO de la respuesta cruda entregada por la API pública de MINSAL (MIDAS).
+ */
+export interface FarmaciaApiDto {
+  fecha?: string;
+  local_id: string;
+  local_nombre: string;
+  comuna_nombre: string;
+  localidad_nombre: string;
+  local_direccion: string;
+  funcionamiento_hora_apertura: string;
+  funcionamiento_hora_cierre: string;
+  local_telefono: string;
+  local_lat: string;
+  local_lng: string;
+  funcionamiento_dia: string;
+  fk_region?: string;
+  local_region?: string;
+}
